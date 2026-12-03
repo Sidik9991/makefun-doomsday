@@ -69,8 +69,23 @@ const candidates: Candidate[] = [
 ];
 
 // Pass 2 — three challengers, judged after pass 1.
-const challengers: Candidate[] = [];
-// (Pass 2 challengers arrive in the next commit.)
+const challengers: Candidate[] = [
+  {
+    text: "The world ends on 31 October 2032, when the dead rise, look around, and decide the living made things worse, so they take the planet back.",
+    scores: { gate: 2, funny: 1, fit: 2, invent: 2, tight: 1 },
+    pass: 2,
+  },
+  {
+    text: "The world ends on 29 February 2036, when the leap-day babies all turn 9 at once and demand the childhoods they were owed.",
+    scores: { gate: 2, funny: 1, fit: 1, invent: 2, tight: 1 },
+    pass: 2,
+  },
+  {
+    text: "The world ends on 1 April 2031, when the moon admits it was only ever Earth's April Fools' prank and switches itself off.",
+    scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 2 },
+    pass: 2,
+  },
+];
 
 function pick(list: Candidate[]): Candidate {
   let best = list[0];
