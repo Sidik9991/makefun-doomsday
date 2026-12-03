@@ -89,10 +89,23 @@ const challengers: Candidate[] = [
   },
 ];
 
+// Tie-break, per the competition's own rule: on equal score the smaller
+// text (fewer bytes) wins; a still-equal length keeps the earlier
+// candidate (earlier receipt). A challenger only displaces the incumbent
+// if it beats it on score, or ties on score and is shorter.
+function byteLen(t: string): number {
+  return Buffer.byteLength(t, "utf8");
+}
+
+function beats(a: Candidate, b: Candidate): boolean {
+  if (total(a.scores) !== total(b.scores)) return total(a.scores) > total(b.scores);
+  return byteLen(a.text) < byteLen(b.text);
+}
+
 function pick(list: Candidate[]): Candidate {
   let best = list[0];
   for (const c of list.slice(1)) {
-    if (total(c.scores) > total(best.scores)) best = c;
+    if (beats(c, best)) best = c;
   }
   return best;
 }
@@ -100,7 +113,7 @@ function pick(list: Candidate[]): Candidate {
 const pass1Winner = pick(candidates);
 let winner = pass1Winner;
 for (const c of challengers) {
-  if (total(c.scores) > total(winner.scores)) winner = c;
+  if (beats(c, winner)) winner = c;
 }
 
 for (const c of [...candidates, ...challengers]) {
