@@ -14,8 +14,10 @@
 //   4. invention: fresh scenario, unlikely cause, twist — weight 2
 //   5. tight and readable in a single line, no long wind-up — weight 1
 //
-// Two passes: pass 1 scores 7 candidates; pass 2 adds 3 challengers that
-// only displace the pass-1 winner if they score strictly higher.
+// Two passes, composed fresh in this session: pass 1 scores 7 candidates;
+// pass 2 adds 3 challengers that only displace the pass-1 winner if they
+// score strictly higher. Weekdays verified against the calendar where a
+// weekday is named (Friday 13 August 2032 is a Friday).
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -32,38 +34,38 @@ function total(s: Scores): number {
 // Pass 1 — seven fresh candidates, written for this entry.
 const candidates: Candidate[] = [
   {
-    text: "The world ends on 1 April 2031, when Earth admits the whole 'habitable planet' thing was an April Fools' prank that ran 4.5 billion years too long.",
+    text: "The world ends on 15 April 2031, when the taxman audits Earth and seizes the atmosphere over 4.5 billion years of undeclared income.",
+    scores: { gate: 2, funny: 2, fit: 2, invent: 2, tight: 2 },
+    pass: 1,
+  },
+  {
+    text: "The world ends on 1 January 2032, when the planet's New Year's resolution is to stop existing — and it actually keeps one for once.",
     scores: { gate: 2, funny: 2, fit: 2, invent: 2, tight: 1 },
     pass: 1,
   },
   {
-    text: "The world ends on 29 February 2032, when Leap Day files for 2,000 years of unpaid overtime and the calendar walks out.",
+    text: "The world ends on 2 February 2032, when the groundhog sees its shadow and orders six more weeks of winter — forever.",
     scores: { gate: 2, funny: 2, fit: 2, invent: 1, tight: 2 },
     pass: 1,
   },
   {
-    text: "The world ends on 31 December 2099, when the last person alive finally reads the terms and conditions and clicks Decline.",
-    scores: { gate: 2, funny: 2, fit: 1, invent: 2, tight: 2 },
+    text: "The world ends on 1 April 2031, when every calendar on Earth flips to 'just kidding' at once — and means it.",
+    scores: { gate: 2, funny: 2, fit: 2, invent: 1, tight: 2 },
     pass: 1,
   },
   {
-    text: "The world ends on Monday, 3 January 2033, when every New Year's resolution comes due at once and the planet declares bankruptcy.",
-    scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 1 },
+    text: "The world ends on 25 December 2030, when the last present under the tree turns out to be the receipt for the planet — and someone kept it.",
+    scores: { gate: 2, funny: 2, fit: 1, invent: 2, tight: 1 },
     pass: 1,
   },
   {
-    text: "The world ends on Friday 13 June 2031, when the calendar runs out of Fridays the 13th to blame things on and gives up.",
+    text: "The world ends on 29 February 2032, when Leap Day turns up four years late, finds no one saved it a seat, and leaves with the planet.",
+    scores: { gate: 2, funny: 1, fit: 2, invent: 2, tight: 1 },
+    pass: 1,
+  },
+  {
+    text: "The world ends on Friday 13 August 2032, when Friday the 13th finally lives up to its reputation and nobody is even surprised.",
     scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 2 },
-    pass: 1,
-  },
-  {
-    text: "The world ends on 25 December 2030, when Santa's naughty list finally outnumbers the nice list and he cancels Christmas - and everything else.",
-    scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 1 },
-    pass: 1,
-  },
-  {
-    text: "The world ends on 14 February 2033, when the last Valentine's card is delivered to the wrong address and humanity breaks up with itself.",
-    scores: { gate: 2, funny: 1, fit: 1, invent: 1, tight: 1 },
     pass: 1,
   },
 ];
@@ -71,18 +73,18 @@ const candidates: Candidate[] = [
 // Pass 2 — three challengers, judged after pass 1.
 const challengers: Candidate[] = [
   {
-    text: "The world ends on 31 October 2032, when the dead rise, look around, and decide the living made things worse, so they take the planet back.",
-    scores: { gate: 2, funny: 1, fit: 2, invent: 2, tight: 1 },
+    text: "The world ends on 21 December 2031, when the shortest day of the year decides not to come back.",
+    scores: { gate: 2, funny: 1, fit: 2, invent: 2, tight: 2 },
     pass: 2,
   },
   {
-    text: "The world ends on 29 February 2036, when the leap-day babies all turn 9 at once and demand the childhoods they were owed.",
-    scores: { gate: 2, funny: 1, fit: 1, invent: 2, tight: 1 },
-    pass: 2,
-  },
-  {
-    text: "The world ends on 1 April 2031, when the moon admits it was only ever Earth's April Fools' prank and switches itself off.",
+    text: "The world ends on 31 December 2031, when the countdown hits zero and the Times Square ball just keeps falling.",
     scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 2 },
+    pass: 2,
+  },
+  {
+    text: "The world ends on 14 February 2032, when Cupid's arrow misses, hits the planet instead, and love finally does us in.",
+    scores: { gate: 2, funny: 1, fit: 2, invent: 1, tight: 1 },
     pass: 2,
   },
 ];

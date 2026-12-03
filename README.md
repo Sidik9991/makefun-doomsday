@@ -1,4 +1,4 @@
-# April Fools' Prank — The End Is Nigh: Funniest Doomsday Prediction
+# Taxman — The End Is Nigh: Funniest Doomsday Prediction
 
 [![make.fun bounty](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 [![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/Sidik9991/makefun-doomsday/rank.svg)](https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "The End Is Nigh: Funniest Doomsday Prediction"](
 
 ## The line
 
-> The world ends on 1 April 2031, when Earth admits the whole 'habitable planet' thing was an April Fools' prank that ran 4.5 billion years too long.
+> The world ends on 15 April 2031, when the taxman audits Earth and seizes the atmosphere over 4.5 billion years of undeclared income.
 
-147 characters, one line. The day IS the joke: 1 April is prank day, and the twist is that Earth's habitability itself was the prank — a 4.5-billion-year setup with one punchline. One idea, day and reason inseparable.
+132 characters, one line. The day IS the joke: 15 April is Tax Day, and the twist is bureaucratic absurdity at planetary scale — the atmosphere seized as back taxes, with a concrete number (4.5 billion years) as the specific detail. One idea, day and reason inseparable.
 
 ## How it works
 
